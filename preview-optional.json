@@ -1,0 +1,82 @@
+{
+  "customer": {
+    "android": {
+      "latest": "99.0.0",
+      "label": "9.9.9",
+      "min": "0.0.0",
+      "notes": [
+        {
+          "title": "Faster ride booking",
+          "detail": "Request a ride in fewer taps"
+        },
+        {
+          "title": "More reliable alerts",
+          "detail": "Get notified on time, even when the app is closed or your phone has been idle for a while."
+        },
+        {
+          "title": "Bug fixes",
+          "detail": "A smoother, steadier app"
+        }
+      ]
+    },
+    "ios": {
+      "latest": "99.0.0",
+      "label": "9.9.9",
+      "min": "0.0.0",
+      "notes": [
+        {
+          "title": "Faster ride booking",
+          "detail": "Request a ride in fewer taps"
+        },
+        {
+          "title": "More reliable alerts",
+          "detail": "Get notified on time, even when the app is closed or your phone has been idle for a while."
+        },
+        {
+          "title": "Bug fixes",
+          "detail": "A smoother, steadier app"
+        }
+      ]
+    }
+  },
+  "driver": {
+    "android": {
+      "latest": "99.0.0",
+      "label": "9.9.9",
+      "min": "0.0.0",
+      "notes": [
+        {
+          "title": "Faster ride booking",
+          "detail": "Request a ride in fewer taps"
+        },
+        {
+          "title": "More reliable alerts",
+          "detail": "Get notified on time, even when the app is closed or your phone has been idle for a while."
+        },
+        {
+          "title": "Bug fixes",
+          "detail": "A smoother, steadier app"
+        }
+      ]
+    },
+    "ios": {
+      "latest": "99.0.0",
+      "label": "9.9.9",
+      "min": "0.0.0",
+      "notes": [
+        {
+          "title": "Faster ride booking",
+          "detail": "Request a ride in fewer taps"
+        },
+        {
+          "title": "More reliable alerts",
+          "detail": "Get notified on time, even when the app is closed or your phone has been idle for a while."
+        },
+        {
+          "title": "Bug fixes",
+          "detail": "A smoother, steadier app"
+        }
+      ]
+    }
+  }
+}
