@@ -1,7 +1,7 @@
 {
   "customer": {
     "android": { "latest": "8.0.11+72", "min": "0.0.0", "notes": [] },
-    "ios": { "latest": "0.0.0", "min": "0.0.0", "notes": [] }
+    "ios": { "latest": "8.0.13+65", "min": "0.0.0", "notes": [] }
   },
   "driver": {
     "android": { "latest": "1.4.10+14", "min": "0.0.0", "notes": [] },
